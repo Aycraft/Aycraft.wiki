@@ -2,11 +2,14 @@
   - [Menu principal](https://github.com/Aycraft/Aycraft/wiki)
 
 # Contribuer
-  - [Comment contribuer]
+  - [Comment contribuer](https://github.com/Aycraft/Aycraft/blob/master/CONTRIBUTING.md)
+  - [Code de conduite](https://github.com/Aycraft/Aycraft/blob/master/CODE_OF_CONDUCT.md)
   - [Contrat de licence du contributeur]()
-  - [Conventions d'écriture]
-  - [Politique sur les contributions]
+  - [Conventions d'écriture]()
+  - [Politique sur les contributions]()
 
 # Informations diverses
   - [Liste des membres du personnel]()
   - [Grades du serveur]()
+  - [License](https://github.com/Aycraft/Aycraft/blob/master/LICENSE)
+  - [Readme](https://github.com/Aycraft/Aycraft/blob/master/README.md)
