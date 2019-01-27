@@ -11,6 +11,7 @@ Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondr
   - [Contrat de licence du contributeur]()
   - [Conventions d'écriture]()
   - [Politique sur les contributions]()
+  - [Liste des contributeurs]()
 
 # Informations diverses
   - [Liste des membres du personnel]()
