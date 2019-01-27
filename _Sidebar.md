@@ -7,6 +7,7 @@
   - [Contrat de licence du contributeur]()
   - [Conventions d'écriture]()
   - [Politique sur les contributions]()
+  - [Liste des contributeurs]()
 
 # Informations diverses
   - [Liste des membres du personnel]()
