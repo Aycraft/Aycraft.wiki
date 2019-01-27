@@ -3,4 +3,14 @@ Aycraft est un serveur [Minecraft](https://minecraft.net/) écrit en fonctions m
 
 Ce wiki documente Aycraft principalement pour les propriétaires du serveur et les développeurs.
 
-Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondre à votre question, vous pouvez discuter avec nous via [notre serveur Discord].
+Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondre à votre question, vous pouvez discuter avec nous via [notre serveur Discord](https://discord.gg/vqRNfaC).
+
+## Contribuer
+  - [Comment contribuer]()
+  - [Contrat de licence du contributeur]()
+  - [Conventions d'écriture]()
+  - [Politique sur les contributions]()
+
+## Informations diverses
+  - [Liste des membres du personnel]()
+  - [Grades du serveur]()
