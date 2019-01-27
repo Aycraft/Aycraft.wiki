@@ -5,12 +5,15 @@ Ce wiki documente Aycraft principalement pour les propriétaires du serveur et l
 
 Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondre à votre question, vous pouvez discuter avec nous via [notre serveur Discord](https://discord.gg/vqRNfaC).
 
-## Contribuer
-  - [Comment contribuer]()
+# Contribuer
+  - [Comment contribuer](https://github.com/Aycraft/Aycraft/blob/master/CONTRIBUTING.md)
+  - [Code de conduite](https://github.com/Aycraft/Aycraft/blob/master/CODE_OF_CONDUCT.md)
   - [Contrat de licence du contributeur]()
   - [Conventions d'écriture]()
   - [Politique sur les contributions]()
 
-## Informations diverses
+# Informations diverses
   - [Liste des membres du personnel]()
   - [Grades du serveur]()
+  - [License](https://github.com/Aycraft/Aycraft/blob/master/LICENSE)
+  - [Readme](https://github.com/Aycraft/Aycraft/blob/master/README.md)
