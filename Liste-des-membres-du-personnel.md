@@ -2,21 +2,21 @@
 
 ## Gestionaires(s)
 ### Fondateur(s) :
-* `aygame`
+[![Aygame](https://avatars3.githubusercontent.com/u/42804032?s=80&v=4)](https://github.com/aygame101)
 ### Administrateur(s) :
 * `Fabaure`
 * `Haugtolas`
 ### Chef-Ingénieur :
-* `mathaym25`
+[![Mathaym](https://avatars3.githubusercontent.com/u/35702771?s=80&v=4)](https://github.com/mathaym25)
 ### Chef-Builder :
 ### Chef-Modérateur :
 ## Personnel
 ### Ingénieur(s) :
-* `Vianpyro`
+[![Vianpyro](https://avatars1.githubusercontent.com/u/10519369?s=80&v=4)](https://github.com/Vianpyro)
 ### Modérateur(s) :
-* `Catsuri33`
+[![Catsuri](https://avatars0.githubusercontent.com/u/38313837?s=80&v=4)](https://github.com/Catsuri33)
 * `_Fire_Ghost_`
-* `matiousse12`
+* [`matiousse12`](https://github.com/matiousse12)
 * `Multicort`
 ### Builder(s) :
 * `Marlax_`
