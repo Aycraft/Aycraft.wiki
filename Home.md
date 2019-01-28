@@ -11,7 +11,7 @@ Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondr
   - [Contrat de licence du contributeur](https://github.com/Aycraft/Aycraft/wiki/Contrat-de-licence-du-contributeur)
   - [Conventions d'écriture](https://github.com/Aycraft/Aycraft/wiki/Conventions-d'%C3%A9criture)
   - [Politique sur les contributions](https://github.com/Aycraft/Aycraft/wiki/Politique-sur-les-contributions)
-  - [Liste des contributeurs]()
+  - [Liste des contributeurs](https://github.com/Aycraft/Aycraft/wiki/Liste-des-contributeurs)
 
 # Informations diverses
   - [Liste des membres du personnel]()
