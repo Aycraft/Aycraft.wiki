@@ -13,7 +13,7 @@
 [![Vianpyro](https://avatars1.githubusercontent.com/u/10519369?s=80&v=4)](https://github.com/Vianpyro)
 [![Simon](https://avatars0.githubusercontent.com/u/31013205?s=80&v=4)](https://github.com/simon511000)
 [![KaXe](https://avatars1.githubusercontent.com/u/42779493?s=80&v=4)](https://github.com/KaXe26)
-[![Maxiboom](https://avatars2.githubusercontent.com/u/24976143?s=460&v=4)](https://github.com/Maxiboom)
+[![Maxiboom](https://avatars2.githubusercontent.com/u/24976143?s=80&v=4)](https://github.com/Maxiboom)
 * Sumatray73
 * Cozax
 * Tkatac
