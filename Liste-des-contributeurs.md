@@ -14,17 +14,27 @@
 [![Simon](https://avatars0.githubusercontent.com/u/31013205?s=80&v=4)](https://github.com/simon511000)
 [![KaXe](https://avatars1.githubusercontent.com/u/42779493?s=80&v=4)](https://github.com/KaXe26)
 * [Maxiboom](https://github.com/Maxiboom)
+* Sumatray73
+* Cozax
+* Tkatac
+* Aymlansto
+* Jony4
 
 ## Modération :
 [![Catsuri](https://avatars0.githubusercontent.com/u/38313837?s=80&v=4)](https://github.com/Catsuri33)
 * [Matiousse](https://github.com/matiousse12)
 * Fire_Ghost
 * [Multicort](https://www.youtube.com/channel/UC998Ri0GjGKxTW3Bi63ErtA)
+* Kayzox_Fr
+* Virus_One
+* AlexoMine
 
 ## Contruction :
 * Kass
 * [Marlax_](https://www.youtube.com/watch?v=vT1bxMGKHOs)
 * [Vinzvador](https://twitter.com/vinzvador)
+* Charlemagne sama
+* Donkeykong_
 
 ## Assistance :
 * [Zaled](https://www.youtube.com/watch?v=k6D9dpCfpOc)
