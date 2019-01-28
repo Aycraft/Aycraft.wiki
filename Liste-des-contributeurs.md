@@ -5,8 +5,8 @@
 
 ## Gestion :
 [![Aygame](https://avatars3.githubusercontent.com/u/42804032?s=80&v=4)](https://github.com/aygame101)
-* Fabaure
-* Haugtolas
+* [Fabaure](https://stats.epicube.fr/player/Fabaure)
+* [Haugtolas](https://fr.namemc.com/profile/0ad64fe9-6f4b-46e1-92e2-0604ab0543e8)
 
 ## Développement :
 [![Mathaym](https://avatars3.githubusercontent.com/u/35702771?s=80&v=4)](https://github.com/mathaym25)
