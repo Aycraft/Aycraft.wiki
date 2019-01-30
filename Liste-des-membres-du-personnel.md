@@ -26,5 +26,4 @@
 ## En période de test
 ### Ingénieur(s) test :
 ### Builder(s) Test :
-* `KaZs`
 ### Modérateur(s) test :
