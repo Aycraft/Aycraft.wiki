@@ -18,3 +18,4 @@ Si vous avez besoin d'aide avec quelque chose ou si le wiki ne peut pas répondr
   - [Grades du serveur]()
   - [License](https://github.com/Aycraft/Aycraft/blob/master/LICENSE)
   - [Readme](https://github.com/Aycraft/Aycraft/blob/master/README.md)
+  - [Installation](https://github.com/Aycraft/Aycraft/wiki/Installation)
